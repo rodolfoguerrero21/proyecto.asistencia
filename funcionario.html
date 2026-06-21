@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil Funcionario - Sede San Joaquín</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>Panel de Funcionario</h2>
+        <a href="index.html" class="btn-salir">Cerrar Sesión</a>
+    </header>
+
+    <main class="contenedor-principal">
+        <h2>Agendar Nueva Visita</h2>
+        <p>Complete los datos del visitante y la actividad.</p>
+        
+        <form id="formulario-visita">
+            
+            <div class="grupo-form">
+                <label>Motivo o Descripción de la Actividad:</label>
+                <input type="text" id="motivo" placeholder="Ej: Reunión de coordinación técnica">
+                <span class="error" id="err-motivo"></span>
+            </div>
+
+            <div class="grupo-form">
+                <label>Tipo de Documento:</label>
+                <select id="tipo-doc">
+                    <option value="RUT">RUT Nacional</option>
+                    <option value="Pasaporte">Pasaporte Extranjero</option>
+                </select>
+            </div>
+            
+            <div class="grupo-form">
+                <label>Número de Documento:</label>
+                <input type="text" id="documento" placeholder="Ej: 12345678-9">
+                <span class="error" id="err-doc"></span>
+            </div>
+
+            <div class="grupo-form">
+                <label>Nombre Completo del Visitante:</label>
+                <input type="text" id="nombre" placeholder="Juan Pérez">
+                <span class="error" id="err-nombre"></span>
+            </div>
+
+            <div class="grupo-form">
+                <label>Fecha de la visita:</label>
+                <input type="date" id="fecha">
+                <span class="error" id="err-fecha"></span>
+            </div>
+
+            <div class="grupo-form">
+                <label>Unidad Destino (Tu Unidad):</label>
+                <select id="unidad">
+                    <option value="Informática">Informática</option>
+                    <option value="Comunicaciones">Comunicaciones</option>
+                    <option value="Dirección">Dirección</option>
+                </select>
+            </div>
+
+            <div class="grupo-form" style="display: flex; flex-direction: row; align-items: center; gap: 10px;">
+                <input type="checkbox" id="viene-auto" style="width: auto;">
+                <label for="viene-auto" style="margin: 0;">¿El visitante viene en automóvil?</label>
+            </div>
+
+            <div id="datos-vehiculo" class="oculto">
+                <div style="display: flex; gap: 10px;">
+                    <input type="text" id="marca" placeholder="Marca (Ej: Toyota)">
+                    <input type="text" id="patente" placeholder="Patente (Ej: ABCD-12)">
+                </div>
+                <span class="error" id="err-auto"></span>
+            </div>
+
+            <button type="submit" class="btn-principal" style="margin-top: 15px;">Guardar Visita en Agenda</button>
+        </form>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/funcionario.js"></script>
+</body>
+</html>

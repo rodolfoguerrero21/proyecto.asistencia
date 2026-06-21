@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrador - Sede San Joaquín</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <h2>Panel de Administrador (Reportes)</h2>
+        <a href="index.html" class="btn-salir">Cerrar Sesión</a>
+    </header>
+
+    <main class="contenedor-principal">
+        <h2>Reporte General de Visitas</h2>
+        <p>Filtre los ingresos por fecha y unidad administrativa[cite: 74, 75].</p>
+        
+        <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+            <input type="date" id="filtro-fecha">
+            <select id="filtro-unidad">
+                <option value="Todas">Todas las unidades</option>
+                <option value="Informática">Informática</option>
+                <option value="Comunicaciones">Comunicaciones</option>
+                <option value="Dirección">Dirección</option>
+            </select>
+            <button id="btn-filtrar" class="btn-principal" style="width: auto;">Generar Reporte</button>
+        </div>
+
+        <div id="lista-admin">
+            </div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>
