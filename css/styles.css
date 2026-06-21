@@ -1,0 +1,107 @@
+/* --- CONFIGURACIONES GENERALES --- */
+body {
+    font-family: Arial, sans-serif; /* Letra fácil de leer */
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- ESTILOS EXCLUSIVOS PARA EL LOGIN --- */
+.fondo-login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Ocupa toda la altura de la pantalla */
+    background-color: #2c3e50; /* Fondo oscuro elegante */
+}
+
+.contenedor-login {
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    text-align: center;
+    width: 300px;
+}
+
+/* --- ESTILOS PARA LOS FORMULARIOS --- */
+.grupo-form {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Evita que el input se salga del borde */
+}
+
+/* --- ESTILOS PARA LOS BOTONES --- */
+.btn-principal {
+    width: 100%;
+    background-color: #3498db;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.btn-principal:hover {
+    background-color: #2980b9; /* Se oscurece al pasar el mouse */
+}
+
+
+/* --- ESTILOS PARA LAS PÁGINAS INTERNAS (Funcionario, Guardia, Admin) --- */
+.navbar {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-salir {
+    background-color: #e74c3c;
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.btn-salir:hover {
+    background-color: #c0392b;
+}
+
+.contenedor-principal {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.oculto {
+    display: none !important;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+    display: block;
+    margin-top: 2px;
+    margin-bottom: 10px;
+}
